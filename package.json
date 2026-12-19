@@ -1,0 +1,52 @@
+{
+  "name": "openapi-breaking-lens",
+  "displayName": "OpenAPI Breaking-Change Lens",
+  "description": "100% offline OpenAPI 3.x and Swagger 2.0 inspector: status bar endpoint stats, inline hygiene diagnostics, and instant breaking-change diff reports against baseline specs.",
+  "version": "1.0.0",
+  "publisher": "soldevtools",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "openapi",
+    "swagger",
+    "rest",
+    "api",
+    "breaking changes",
+    "diff",
+    "linter",
+    "yaml",
+    "json",
+    "schema"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tlf2232003-lgtm/vscode-openapi-breaking-lens"
+  },
+  "activationEvents": [
+    "onLanguage:json",
+    "onLanguage:yaml"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "openapiBreakingLens.diffAgainstFile",
+        "title": "OpenAPI Lens: Diff Current Spec Against File..."
+      },
+      {
+        "command": "openapiBreakingLens.openBrowserTool",
+        "title": "OpenAPI Lens: Open Free Browser Diff Tool"
+      }
+    ]
+  }
+}
